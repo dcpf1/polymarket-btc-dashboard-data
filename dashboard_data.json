@@ -1,32 +1,140 @@
 {
-  "generated_at": "2026-11-29T07:54:25.775865+00:00",
+  "generated_at": "2026-11-30T07:37:53.562632+00:00",
   "balance": {
-    "current": 35.9706,
-    "cash": 35.9706,
+    "current": 32.578,
+    "cash": 32.578,
     "deployed": 0,
     "unrealized": 0,
     "starting": 150.0,
     "peak": 127.6979,
-    "pnl_usd": -114.0294,
-    "pnl_pct": -76.0196
+    "pnl_usd": -117.422,
+    "pnl_pct": -78.2813
   },
   "trades": {
-    "total": 968,
-    "wins": 735,
-    "losses": 233,
-    "total_pnl": -114.0294
+    "total": 980,
+    "wins": 743,
+    "losses": 237,
+    "total_pnl": -117.422
   },
   "perf": {
-    "win_rate": 0.7593,
-    "avg_pnl_per_trade": -0.1178,
-    "n": 968,
-    "cap_bind_rate": 0.3606,
+    "win_rate": 0.7582,
+    "avg_pnl_per_trade": -0.1198,
+    "n": 980,
+    "cap_bind_rate": 0.3592,
     "status": "red",
     "derisk_mult": 0.3,
-    "drawdown_pct": 71.8315
+    "drawdown_pct": 74.4882
   },
   "open_positions": [],
   "recent_resolved": [
+    {
+      "ts": "2026-11-30T02:57:34.891775+00:00",
+      "coin": "btc",
+      "side": "Down",
+      "entry": 0.81,
+      "correct": false,
+      "pnl": -2.0266,
+      "note": ""
+    },
+    {
+      "ts": "2026-11-30T02:52:11.197131+00:00",
+      "coin": "btc",
+      "side": "Up",
+      "entry": 0.63,
+      "correct": true,
+      "pnl": 1.1228,
+      "note": ""
+    },
+    {
+      "ts": "2026-11-30T02:31:46.210759+00:00",
+      "coin": "btc",
+      "side": "Down",
+      "entry": 0.75,
+      "correct": true,
+      "pnl": 0.6317,
+      "note": ""
+    },
+    {
+      "ts": "2026-11-30T00:18:05.703356+00:00",
+      "coin": "btc",
+      "side": "Up",
+      "entry": 0.85,
+      "correct": true,
+      "pnl": 0.3319,
+      "note": ""
+    },
+    {
+      "ts": "2026-11-30T00:16:46.210979+00:00",
+      "coin": "btc",
+      "side": "Up",
+      "entry": 0.89,
+      "correct": true,
+      "pnl": 0.5215,
+      "note": ""
+    },
+    {
+      "ts": "2026-11-29T23:17:16.248812+00:00",
+      "coin": "btc",
+      "side": "Down",
+      "entry": 0.9,
+      "correct": true,
+      "pnl": 0.4685,
+      "note": ""
+    },
+    {
+      "ts": "2026-11-29T22:56:38.225265+00:00",
+      "coin": "btc",
+      "side": "Down",
+      "entry": 0.9,
+      "correct": true,
+      "pnl": 0.4685,
+      "note": ""
+    },
+    {
+      "ts": "2026-11-29T22:32:05.168880+00:00",
+      "coin": "btc",
+      "side": "Down",
+      "entry": 0.68,
+      "correct": false,
+      "pnl": -2.0448,
+      "note": ""
+    },
+    {
+      "ts": "2026-11-29T19:31:29.779757+00:00",
+      "coin": "btc",
+      "side": "Down",
+      "entry": 0.81,
+      "correct": false,
+      "pnl": -2.0266,
+      "note": ""
+    },
+    {
+      "ts": "2026-11-29T15:02:15.836741+00:00",
+      "coin": "btc",
+      "side": "Up",
+      "entry": 0.77,
+      "correct": true,
+      "pnl": 0.5652,
+      "note": ""
+    },
+    {
+      "ts": "2026-11-29T10:26:05.737775+00:00",
+      "coin": "btc",
+      "side": "Up",
+      "entry": 0.75,
+      "correct": true,
+      "pnl": 0.6317,
+      "note": ""
+    },
+    {
+      "ts": "2026-11-29T09:22:03.773951+00:00",
+      "coin": "btc",
+      "side": "Down",
+      "entry": 0.74,
+      "correct": false,
+      "pnl": -2.0364,
+      "note": ""
+    },
     {
       "ts": "2026-11-28T07:21:36.707122+00:00",
       "coin": "btc",
@@ -188,121 +296,13 @@
       "correct": true,
       "pnl": 0.472,
       "note": ""
-    },
-    {
-      "ts": "2026-11-27T00:53:41.395566+00:00",
-      "coin": "btc",
-      "side": "Up",
-      "entry": 0.85,
-      "correct": true,
-      "pnl": 0.3319,
-      "note": ""
-    },
-    {
-      "ts": "2026-11-26T17:06:32.836288+00:00",
-      "coin": "btc",
-      "side": "Up",
-      "entry": 0.83,
-      "correct": false,
-      "pnl": -2.0238,
-      "note": ""
-    },
-    {
-      "ts": "2026-11-26T16:03:40.079581+00:00",
-      "coin": "btc",
-      "side": "Down",
-      "entry": 0.73,
-      "correct": false,
-      "pnl": -2.0378,
-      "note": ""
-    },
-    {
-      "ts": "2026-11-26T07:18:28.465491+00:00",
-      "coin": "btc",
-      "side": "Down",
-      "entry": 0.93,
-      "correct": true,
-      "pnl": 0.3167,
-      "note": ""
-    },
-    {
-      "ts": "2026-11-26T06:53:45.639406+00:00",
-      "coin": "btc",
-      "side": "Down",
-      "entry": 0.86,
-      "correct": false,
-      "pnl": -4.3421,
-      "note": ""
-    },
-    {
-      "ts": "2026-11-26T04:01:31.044855+00:00",
-      "coin": "btc",
-      "side": "Down",
-      "entry": 0.89,
-      "correct": true,
-      "pnl": 0.5215,
-      "note": ""
-    },
-    {
-      "ts": "2026-11-26T02:37:00.100468+00:00",
-      "coin": "btc",
-      "side": "Up",
-      "entry": 0.61,
-      "correct": false,
-      "pnl": -2.0546,
-      "note": ""
-    },
-    {
-      "ts": "2026-11-26T00:36:30.465633+00:00",
-      "coin": "btc",
-      "side": "Down",
-      "entry": 0.88,
-      "correct": true,
-      "pnl": 0.5758,
-      "note": ""
-    },
-    {
-      "ts": "2026-11-25T22:59:34.261421+00:00",
-      "coin": "btc",
-      "side": "Down",
-      "entry": 0.73,
-      "correct": false,
-      "pnl": -2.0378,
-      "note": ""
-    },
-    {
-      "ts": "2026-11-25T20:43:14.656241+00:00",
-      "coin": "btc",
-      "side": "Down",
-      "entry": 0.93,
-      "correct": true,
-      "pnl": 0.3167,
-      "note": ""
-    },
-    {
-      "ts": "2026-11-25T19:11:32.116452+00:00",
-      "coin": "btc",
-      "side": "Down",
-      "entry": 0.55,
-      "correct": false,
-      "pnl": -2.063,
-      "note": ""
-    },
-    {
-      "ts": "2026-11-25T18:33:41.656701+00:00",
-      "coin": "btc",
-      "side": "Down",
-      "entry": 0.89,
-      "correct": true,
-      "pnl": 0.5215,
-      "note": ""
     }
   ],
   "strategy_stats": {
     "stickiness": {
-      "n": 988,
-      "win_rate": 0.8128,
-      "total_pnl": -56.198
+      "n": 992,
+      "win_rate": 0.8125,
+      "total_pnl": -59.3003
     },
     "cross_coin": {
       "n": 171,
@@ -322,9 +322,9 @@
   },
   "coin_stats": {
     "btc": {
-      "n": 968,
-      "win_rate": 0.7593,
-      "total_pnl": -114.0294
+      "n": 980,
+      "win_rate": 0.7582,
+      "total_pnl": -117.422
     },
     "eth": {
       "n": 44,
@@ -334,25 +334,43 @@
   },
   "eth_book": {
     "balance": {
-      "current": 172.9315,
-      "cash": 172.9315,
+      "current": 177.0656,
+      "cash": 177.0656,
       "deployed": 0,
       "starting": 150.0,
-      "peak": 172.9638,
-      "pnl_usd": 22.9315,
-      "pnl_pct": 15.2877,
-      "drawdown_pct": 0.0187
+      "peak": 177.0791,
+      "pnl_usd": 27.0656,
+      "pnl_pct": 18.0437,
+      "drawdown_pct": 0.0076
     },
     "trades": {
-      "total": 44,
-      "wins": 36,
+      "total": 46,
+      "wins": 38,
       "losses": 8,
-      "total_pnl": 22.9315,
-      "win_rate": 0.8182,
-      "avg_pnl": 0.5212
+      "total_pnl": 27.0656,
+      "win_rate": 0.8261,
+      "avg_pnl": 0.5884
     },
     "open_positions": [],
     "recent_resolved": [
+      {
+        "ts": "2026-11-30T00:18:36.325433+00:00",
+        "coin": "eth",
+        "side": "Up",
+        "entry": 0.7,
+        "correct": true,
+        "pnl": 0.8151,
+        "note": ""
+      },
+      {
+        "ts": "2026-11-29T23:17:46.102798+00:00",
+        "coin": "eth",
+        "side": "Down",
+        "entry": 0.81,
+        "correct": true,
+        "pnl": 3.319,
+        "note": ""
+      },
       {
         "ts": "2026-11-27T18:28:34.696494+00:00",
         "coin": "eth",
@@ -603,24 +621,6 @@
         "entry": 0.89,
         "correct": true,
         "pnl": 1.7384,
-        "note": ""
-      },
-      {
-        "ts": "2026-11-24T16:24:10.618103+00:00",
-        "coin": "eth",
-        "side": "Down",
-        "entry": 0.86,
-        "correct": true,
-        "pnl": 2.2949,
-        "note": ""
-      },
-      {
-        "ts": "2026-11-24T15:28:06.177333+00:00",
-        "coin": "eth",
-        "side": "Down",
-        "entry": 0.52,
-        "correct": true,
-        "pnl": 1.779,
         "note": ""
       }
     ]
